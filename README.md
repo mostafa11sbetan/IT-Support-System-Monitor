@@ -34,5 +34,13 @@ CPU, RAM and disk warnings begin at 80%; high usage begins at 95%. A single read
 - `tests/`: diagnostic and export tests.
 - `.github/workflows/tests.yml`: CI configuration.
 
+## Verified automated tests
+
+The [Windows and Linux CI run](https://github.com/mostafa11sbetan/IT-Support-System-Monitor/actions/runs/49274470442) completed successfully: 14 tests passed on each operating system (28 executions in total). Coverage includes resource thresholds, diagnostic rules, report export and live system sampling. This does not verify the graphical interface or external network endpoints on both platforms.
+
+## Practical support scenarios
+
+See the [troubleshooting playbook](docs/troubleshooting.md) for a repeatable diagnostic workflow and example support scenarios.
+
 ## Learning scope
 This project is an AI-assisted practice scaffold for hands-on learning, not professional IT experience or an enterprise monitoring solution. It does not change system settings, repair faults automatically, scan networks, or require administrator rights. No Active Directory or PowerShell experience is implied. GUI and external network probes should be tested on the user's own machine. Follow the CI badge for automated test results.
